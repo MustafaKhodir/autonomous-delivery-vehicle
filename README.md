@@ -24,7 +24,7 @@ This was a team project with four people, and I led it. I was team leader and Sc
 - Set up and ran Jira for the backlog, sprints and burndown charts, and set up the GitLab repository and file structure so everyone could work on their sections.
 - Wrote the motion and steering code, working out how pulse width modulation controls the car's speed and where to change it, and helped test the sensor code.
 - Designed the 3D printed parts and mounts, from hand sketches through TinkerCAD and SolidWorks models to the printed parts, then fitted them to the car. The parts include the medication holder, the front ultrasonic sensor holder, the side holders and the exhaust decorations.
-- Designed the electronics and wiring and the software architecture for the car, using AutoCAD and SolidWorks for the design work.
+- Designed the electronics and wiring in AutoCAD and SolidWorks, and planned the software architecture for the car.
 - Wrote the one page technical research on PWM, I2C and SPI that we used when choosing how to connect the sensors.
 - Built both the MVP and final presentations from scratch, created the AFEX30 logo and slogan, and wrote the marketing plan, product context and project management sections of the reports.
 
@@ -85,10 +85,10 @@ The code for this team project is not part of this portfolio. I am happy to walk
 
 ## What's in this repo
 
-- `media/photos/` photos of the car during the build and finished, the printed parts and the sensor holder.
+- `media/photos/`: photos of the car during the build and finished, the printed parts and the sensor holder.
 - `media/cad/` TinkerCAD screenshots of the car exterior, the medication holder, the sensor holder and the decorations. The last two are later revisions of the holder and bracket.
-- `media/demo/` a short clip of the drive test and the simulation of how the car would react.
-- `media/figures/` my original hand sketch of the car exterior and the AFEX30 logo and slogan.
+- `media/demo/`: a short clip of the drive test and the simulation of how the car would react.
+- `media/figures/`: my original hand sketch of the car exterior and the AFEX30 logo and slogan.
 
 ## Demo
 
