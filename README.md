@@ -13,7 +13,7 @@ The car ran in our final demo. The only footage I have is a bench test of the dr
 - The speed is set in code using pulse width modulation, so the car can be made slower or faster for safety. We showed it accelerating and decelerating in the demos.
 - Extra 3D printed parts give the car a front sensor mount, side holders and a set of exhaust style decorations so it looks like a finished product rather than a bare chassis.
 
-The idea behind it was that older people living in care homes or alone often need medication at set times and do not always have someone free to bring it. This proof of concept shows a small, slow, sensor based car can carry those items while avoiding obstacles on the way, as a first step towards a delivery robot that works alongside carers.
+The idea behind it was that older people living in care homes or alone often need medication at set times and do not always have someone free to bring it. This proof of concept shows a small, slow, sensor based car can carry those items and avoid obstacles on the way.
 
 ## My role
 
@@ -84,7 +84,7 @@ The code for this team project is not part of this portfolio. I am happy to walk
 ## What's in this repo
 
 - `media/photos/`: photos of the car during the build and finished, the printed parts and the sensor holder.
-- `media/cad/` TinkerCAD screenshots of the car exterior, the medication holder, the sensor holder and the decorations. The last two are later revisions of the holder and bracket.
+- `media/cad/`: TinkerCAD screenshots of the car exterior, the medication holder, the sensor holder and the decorations. The last two are later revisions of the holder and bracket.
 - `media/demo/`: a short clip of the drive test and the simulation of how the car would react.
 - `media/figures/`: my original hand sketch of the car exterior and the AFEX30 logo and slogan.
 
