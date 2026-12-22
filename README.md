@@ -28,8 +28,6 @@ This was a team project with four people, and I led it. I was team leader and Sc
 - Wrote the one page technical research on PWM, I2C and SPI that we used when choosing how to connect the sensors.
 - Built both the MVP and final presentations from scratch, created the AFEX30 logo and slogan, and wrote the marketing plan, product context and project management sections of the reports.
 
-It was a team of four, and I shared the credit with my teammates in our report.
-
 ## How it works
 
 ### The car
