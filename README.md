@@ -50,7 +50,7 @@ flowchart LR
 
 ### Speed and steering
 
-The speed controller takes a PWM signal. The pulse width sets how fast the car goes, so the motion code changes that pulse width to accelerate, decelerate and stop. I learned PWM first on an mbed board driving a small speaker, where changing the frequency changed the pitch. The car works differently: the frequency stays fixed and only the pulse width changes. A wider pulse means a faster car, and steering is set the same way on the steering servo.
+The speed controller takes a PWM signal. The pulse width sets how fast the car goes, so the motion code changes that pulse width to accelerate, decelerate and stop. I learned PWM first on an mbed board driving a small speaker, where changing the frequency changed the pitch. The car works differently: the frequency stays fixed and only the pulse width changes. Going forwards, a wider pulse means a faster car, and steering is set the same way on the steering servo.
 
 ### Obstacle avoidance
 
